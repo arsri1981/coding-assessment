@@ -70,4 +70,7 @@ Managers within acceptable range (120%-150%): 1
 
 ### Sample Data
 
-A sample CSV file is provided in `data/employees.csv` for testing purposes.
+Sample CSV files are provided in the `data/` directory for testing purposes:
+- `employees.csv` - Main example with 12 employees, showing overpaid managers
+- `underpaid_manager.csv` - Example demonstrating an underpaid manager
+- `underpaid_example.csv` - Additional example with complex hierarchy
